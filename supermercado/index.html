@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Supermercado 🛒</title>
+    <meta name="description"
+        content="Sistema de carrito de compras interactivo para supermercado. Agrega, elimina y gestiona tus productos fácilmente.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <div id="toast"></div>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="header-logo">
+                <span class="logo-icon">🛒</span>
+                <div>
+                    <h1>Mi Supermercado</h1>
+                    <p class="header-sub">Compra fresco, compra fácil</p>
+                </div>
+            </div>
+            <div class="header-cart-summary">
+                <div class="cart-icon-wrapper">
+                    <span>🛒</span>
+                    <span id="cartBadge" class="cart-badge" style="display:none">0</span>
+                </div>
+            </div>
+        </header>
+
+
+        <section class="seccion">
+            <div class="seccion-header">
+                <h2>🧺 Productos Disponibles</h2>
+                <p class="seccion-sub">Selecciona los productos que deseas agregar a tu carrito</p>
+            </div>
+
+
+            <div id="filtrosCategoria" class="filtros-categoria"></div>
+
+
+            <div id="productosLista" class="productos-grid"></div>
+        </section>
+
+
+        <section class="seccion carrito-seccion">
+            <div class="seccion-header">
+                <h2>🛒 Tu Carrito</h2>
+                <p class="seccion-sub">Revisa y ajusta los productos antes de finalizar</p>
+            </div>
+
+            <div id="carritoLista" class="carrito-items"></div>
+
+
+            <div class="carrito-resumen">
+                <div class="resumen-fila">
+                    <span>Total de productos:</span>
+                    <strong id="totalCantidad">0</strong>
+                </div>
+                <div class="resumen-fila resumen-total">
+                    <span>Precio total:</span>
+                    <strong>$<span id="totalPrecio">0.00</span></strong>
+                </div>
+                <div class="resumen-acciones">
+                    <button id="limpiarCarrito" class="btn-limpiar">🗑 Limpiar Carrito</button>
+                    <button class="btn-comprar" onclick="mostrarToast('¡Compra realizada con éxito! 🎉')">✅ Finalizar
+                        Compra</button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
